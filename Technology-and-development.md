@@ -1,4 +1,5 @@
-This game is a Progressive Web Application (https://developers.google.com/web/progressive-web-apps/)
+# Progressive Web Application
+This game is a PWA (https://developers.google.com/web/progressive-web-apps/)
 
 # Game code
 I used several computer languages:
