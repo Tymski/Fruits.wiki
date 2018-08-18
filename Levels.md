@@ -1,5 +1,5 @@
 There are hundreds of levels in the game. They vary in size, object diversity and difficulty.  
-Each level is a rectangular grid, however not every grid cell has to contain an object.
+Each level is a placed on square tiles, however not every tile has to contain an object.  
 
 ### Solutions
 Levels usually have a many different valid solutions and all levels have at least one solution.  
