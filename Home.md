@@ -28,7 +28,7 @@ You can get up to 3 stars for a level.
 Levels are grouped into packs. Each pack has many levels in similar size and difficulty. But the bigger number level, the bigger it is and the more fruit variety in the level. Level 3 may have 3 different fruit types and level 150 may have 8 different fruit types. But there are no hard rules.
 
 ## Bombs, dynamite, landmines...
-Explosive levels contain explosive objects. Each of those can destroy 3x3 area. But only the 2 explosives you click on during making a move explode. The bombs in-between the 2 act as regular fruits. There are no chain reactions going on while dealing with explosives in this game.
+Explosive levels contain explosive objects. Each of those can destroy 3x3 area. But only the 2 explosives you click and every explosive in-between explodes. There are no chain reactions going on with explosives in this game. That means explosives in the 3x3 area that are not in-between, don't explode.
 
 # Let's play!
 Currently game is hosted on: http://fruits.azurewebsites.net/
