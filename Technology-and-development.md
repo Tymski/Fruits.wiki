@@ -20,7 +20,6 @@ I also used different graphics programs to create my own graphics and manipulate
 Note: If I were to make the game again, I would use some game creation tool, like Phaser(https://phaser.io/) or Unity(https://unity3d.com/).
 
 # Map creation
-I created custom map editor in js and html. It requires passing the level to save it on the server, so I can't save levels without solutions. After realizing I need **a lot of levels** and it will take one eternity to finish the game, I created a random map generator. Changing different parameters in the generator, allows for creating pretty interesting levels.
+I created custom map editor in js and html. It requires passing the level to save it on the server, so I can't save levels without solutions. After realizing I need **a lot of levels** and it will take one eternity to finish the game, I created a random map generator. Changing different parameters in the generator allows for creating pretty interesting levels.
 
-I worked on the game for 6 months and it's nowhere near done. That's a pity. But I learned a lot.
 
