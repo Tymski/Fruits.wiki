@@ -1,6 +1,6 @@
 # Welcome to the Fruits Smasher Logic game wiki!
 
-For now you can play on http://fruits.azurewebsites.net/ but that will change in the future.  
+You can play on https://tymski.github.io/Fruits/  
 
 It is a logic game for your browser, both for mobile and for PC. Game is played on a tiled board that is full of fruits. Goal of the game is to collect all the fruits on the board by making multiple moves. Moves can be played in the same column, row or diagonal.  
   
@@ -30,5 +30,4 @@ Levels are grouped into packs. Each pack has many levels in similar size and dif
 ## Bombs, dynamite, landmines...
 Explosive levels contain explosive objects. Each of those can destroy 3x3 area. But only the 2 explosives you click and every explosive in-between explodes. There are no chain reactions going on with explosives in this game. That means explosives in the 3x3 area that are not in-between, don't explode.
 
-# Let's play!
-Currently game is hosted on: http://fruits.azurewebsites.net/
+# Let's play! [Click!](https://tymski.github.io/Fruits/)
